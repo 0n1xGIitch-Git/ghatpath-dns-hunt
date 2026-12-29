@@ -1,0 +1,6 @@
+# Ghatpath Coach Lines - DNS threat hunt blocklist
+cdn-mirror-sync.example
+cloudsync-backup.example
+bzd4oepvbncride.example
+vxecauqwrzert.example
+ijskfrgluefp.example
